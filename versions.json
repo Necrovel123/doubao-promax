@@ -1,0 +1,191 @@
+[
+  {
+    "version": 1,
+    "arena_version_id": "v_08d2953c665d",
+    "source_sha256": "c3a79dc493a7a870183327f6ee88789ed116627452a41555d2e0511d35e7cecb",
+    "source_bytes": 78309,
+    "source_file": "doubao_promax_v01.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "守恒 v8 单挑精简版，保留延迟校正与 12 步对局推演。"
+  },
+  {
+    "version": 2,
+    "arena_version_id": "v_fb75225a4d92",
+    "source_sha256": "eafd4b54ccaf50bf98151caccd00d48dc4546c2e34b07b63fdf416d6ff2ed97e",
+    "source_bytes": 378680,
+    "source_file": "doubao_promax_v02.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "v2 · 单挑防反与 Astra 海选开局推演"
+  },
+  {
+    "version": 3,
+    "arena_version_id": "v_7c50b588db58",
+    "source_sha256": "77bd9d21bbf6fda8d66f1cdf5729d1f4d72ae72c8379ef2b610373baf3cdbb87",
+    "source_bytes": 383404,
+    "source_file": "doubao_promax_v03.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "按近战起手时的持镖状态预测冲刺接踢，调整落坑及回镖追击风险。"
+  },
+  {
+    "version": 4,
+    "arena_version_id": "v_fd731ecaa95b",
+    "source_sha256": "18caad4cf44b6cdd119a614c440aa0f46b1c56d18ec1b7f7d189b0d4d5fee9f4",
+    "source_bytes": 384274,
+    "source_file": "doubao_promax_v04.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "根据前十回放调整中距离格挡。对手仍显示持镖时，以多条走位预测判断是否值得提前挥砍。"
+  },
+  {
+    "version": 5,
+    "arena_version_id": "v_7276895855ed",
+    "source_sha256": "af9434721cfa38c02929ed15614aefcf5b38b41f2fa6d2683df6d3a50e92e4f7",
+    "source_bytes": 386379,
+    "source_file": "doubao_promax_v05.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "基于 v4。对手空手冲刺接踢时，检查滑行落点，必要时调整投镖或走位方向以避开坍塌区。"
+  },
+  {
+    "version": 6,
+    "arena_version_id": "v_0ad508e1f4f9",
+    "source_sha256": "0fe48250757a6c62527e705d41cf9fcd4275d3bab1a8458ada673318dc2f57bf",
+    "source_bytes": 388777,
+    "source_file": "doubao_promax_v06.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "在对手空手、回旋镖返程时预测冲刺接踢，调整交会时的挥砍时机和方向。"
+  },
+  {
+    "version": 7,
+    "arena_version_id": "v_c29707809ea5",
+    "source_sha256": "e743f8405cae67e01238b4764a527dbb89685abd6c17902f9af1a74e73cc6709",
+    "source_bytes": 319552,
+    "source_file": "doubao_promax_v07.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "在持镖对手可闪避时重估中距离出手收益，以 15 步裁判推演筛选走位和攻击。"
+  },
+  {
+    "version": 8,
+    "arena_version_id": "v_4024ab10e616",
+    "source_sha256": "0efaa1b8099d11f6dabbd144352be5dc02f5320b15dd36f93dbbe359b67b2cab",
+    "source_bytes": 322449,
+    "source_file": "doubao_promax_v08.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "根据延迟观测调整投镖蓄势走位、预判对手提前出手，并避开两镖相撞后的抢镖反击。"
+  },
+  {
+    "version": 9,
+    "arena_version_id": "v_78519304edb6",
+    "source_sha256": "956ca4703a4fb78336d26222b64170238460c031ee648c6f2af8da0b682a68f5",
+    "source_bytes": 262892,
+    "source_file": "doubao_promax_v09.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "采用公开 NeonVortex 衍生的单挑规划器，根据双方持镖状态切换追击、横移和冲刺风险；强化对邻近天梯选手的实战表现。"
+  },
+  {
+    "version": 10,
+    "arena_version_id": "v_645a37896c44",
+    "source_sha256": "2271d9507a06370d2cee48770e88dc51583b6d5f284d27d35097c490ecc2e91f",
+    "source_bytes": 295603,
+    "source_file": "doubao_promax_v10.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "在公开排位回放上学习移动和出手，融合候选动作与物理搜索"
+  },
+  {
+    "version": 11,
+    "arena_version_id": "v_ddd8beaf67ae",
+    "source_sha256": "c1de1aa4b138b07542357174b49b80427360c15dd05f3798549ee490581b77a2",
+    "source_bytes": 301077,
+    "source_file": "doubao_promax_v11.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "游戏内击退后预测回旋镖路径，在对手硬直窗口跟进得分"
+  },
+  {
+    "version": 12,
+    "arena_version_id": "v_dbb9868538d3",
+    "source_sha256": "ebd0f665041ba05777e38f7abb0d760973c6fc6c2b476fc33744a39b986cd4b4",
+    "source_bytes": 302999,
+    "source_file": "doubao_promax_v12.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "按实测轨迹误差校准对方返程镖的回收路径与安全距离"
+  },
+  {
+    "version": 13,
+    "arena_version_id": "v_c092f61e0e34",
+    "source_sha256": "8a67ee61a7a65ebc267e65f978ee1d4d12e132a2db8bc8453d58e2e40f4309c0",
+    "source_bytes": 303927,
+    "source_file": "doubao_promax_v13.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "用公开回放估计动作时机，结合游戏物理预测筛选回旋镖投掷和冲刺后的动作"
+  },
+  {
+    "version": 14,
+    "arena_version_id": "v_06709588566a",
+    "source_sha256": "8ef306028b55de31372412d1d7a2d0177f3d6b6ef1df528cd7ad34b70b856c8c",
+    "source_bytes": 324397,
+    "source_file": "doubao_promax_v14.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "基于正式公开回放的开局走位，根据地图与双方出生位置选择起步路线"
+  },
+  {
+    "version": 15,
+    "arena_version_id": "v_a65b924475c9",
+    "source_sha256": "7cad610db875f6124fb5bc01f6d4e8dd5f2db34e7534963cb37de9d05ca89c95",
+    "source_bytes": 325383,
+    "source_file": "doubao_promax_v15.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "近距离交锋时为走位、投镖、冲刺、格挡等动作分别保留候选，再按裁判物理推演选招"
+  },
+  {
+    "version": 16,
+    "arena_version_id": "v_a530590d33ac",
+    "source_sha256": "b9e265c568928d3eaa388fbf268b127c9be783ee1b800428477371f3243a55bc",
+    "source_bytes": 331615,
+    "source_file": "doubao_promax_v16.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "根据公开对战回放改善对手投镖方向估计，调整近距离防守时预判的飞镖轨迹"
+  },
+  {
+    "version": 17,
+    "arena_version_id": "v_87b23f355352",
+    "source_sha256": "f1f6c981dec243c46363b7ffcb2b42663d41be3b47e463568ba47f491ce385d2",
+    "source_bytes": 332807,
+    "source_file": "doubao_promax_v17.cpp",
+    "release_scope": "complete submitted source under existing MIT notices",
+    "arena_note": "格挡来镖前预判对手能否在挥砍后摇期间冲刺踢击，降低被踢落悬崖的格挡选择优先级"
+  },
+  {
+    "version": 18,
+    "arena_version_id": "v_f4d54e0b73f7",
+    "source_sha256": "f179a8b0b4c636e36ad342009a6a24288d3129b28e4d153f53f072abf5e43675",
+    "source_bytes": 929309,
+    "source_file": null,
+    "release_scope": "full source withheld: inherited S3.1 code/weight redistribution permission not established; independently rewritten v21 modules published separately",
+    "arena_note": "v18：基于提供的 S3.1，防守继续寻找低风险候选，瞄准微调风险不回升。六图独立对 v17：34胜2平12负；线上六图零故障。"
+  },
+  {
+    "version": 19,
+    "arena_version_id": "v_aba40c21a29b",
+    "source_sha256": "7125724a51c2d863ec466809c04fe879162dcadfe803452678f3374822676417",
+    "source_bytes": 930491,
+    "source_file": null,
+    "release_scope": "full source withheld: inherited S3.1 code/weight redistribution permission not established; independently rewritten v21 modules published separately",
+    "arena_note": "v19：固定缓冲与嵌入复用、精确top-1、推理热点优化。168对本地回放一致；三强线上12对：7胜5负，零故障，单步均耗降7.5%，各局P99均值降8.2%。"
+  },
+  {
+    "version": 20,
+    "arena_version_id": "v_211a220324f1",
+    "source_sha256": "12cdaa3e242abcb549114f4ff08df05efc2a0e823fd7d9ccfef0a36e1d830bb6",
+    "source_bytes": 929259,
+    "source_file": null,
+    "release_scope": "full source withheld: inherited S3.1 code/weight redistribution permission not established; independently rewritten v21 modules published separately",
+    "arena_note": "v20：神经策略采样校准，取消不稳定的子角度后处理，清理冗余注释。冻结源码后完成六图换边、历史与公开对手留出测试及当前前三的线上固定对照。"
+  },
+  {
+    "version": 21,
+    "arena_version_id": "v_ac8069a28194",
+    "source_sha256": "12e990788fa6e3f369b6ebcd597bc757ee87c18c185e001305deec8ecb34e54f",
+    "source_bytes": 932580,
+    "source_file": null,
+    "release_scope": "full source withheld: inherited S3.1 code/weight redistribution permission not established; independently rewritten v21 modules published separately",
+    "arena_note": "v21：神经推理与候选队列实质重构，4/8步安全控制；继承权重，独立留出验证"
+  }
+]
