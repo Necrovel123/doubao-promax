@@ -1,0 +1,160 @@
+{
+  "source_sha256": "ecdf87693052bb7ae6cb53b2633f7b7801bc275251b907187658b55525480d25",
+  "complete": true,
+  "candidate_games": 16,
+  "candidate_points": 7,
+  "candidate_wins": 7,
+  "candidate_draws": 0,
+  "candidate_faults": 0,
+  "candidate_max_p99_ms": 0.8,
+  "opponents": {
+    "Amakira-u2": {
+      "games": 2,
+      "points": 0,
+      "p99_ms": [
+        0.6,
+        0.7
+      ]
+    },
+    "最弱陪练": {
+      "games": 2,
+      "points": 1,
+      "p99_ms": [
+        0.5,
+        0.6
+      ]
+    },
+    "Claude Dots Bot": {
+      "games": 2,
+      "points": 1,
+      "p99_ms": [
+        0.6,
+        0.7
+      ]
+    },
+    "我已启动": {
+      "games": 2,
+      "points": 1,
+      "p99_ms": [
+        0.7,
+        0.7
+      ]
+    },
+    "爱借鉴的千问": {
+      "games": 2,
+      "points": 1,
+      "p99_ms": [
+        0.6,
+        0.7
+      ]
+    },
+    "Lite0812的回旋镖": {
+      "games": 2,
+      "points": 1,
+      "p99_ms": [
+        0.6,
+        0.7
+      ]
+    },
+    "gemini3.1flash": {
+      "games": 2,
+      "points": 1,
+      "p99_ms": [
+        0.6,
+        0.8
+      ]
+    },
+    "Neon-RL (PPO)": {
+      "games": 2,
+      "points": 1,
+      "p99_ms": [
+        0.6,
+        0.5
+      ]
+    }
+  },
+  "u2": {
+    "candidate_games": 2,
+    "candidate_points": 0,
+    "baseline_games": 2,
+    "baseline_points": 0,
+    "candidate_p99_ms": [
+      0.6,
+      0.7
+    ],
+    "baseline_p99_ms": [
+      1.3,
+      1
+    ]
+  },
+  "skipped": [
+    {
+      "bot": "b_b1dd218eed4f",
+      "name": "meow-forge",
+      "reason": "Test API and public profile returned 404; absent from available opponents. Original 18-game promotion gate is not relaxed."
+    },
+    {
+      "bot": "b_b1dd218eed4f",
+      "name": "meow-forge",
+      "reason": "Test API and public profile returned 404; absent from available opponents. Original 18-game promotion gate is not relaxed."
+    },
+    {
+      "bot": "b_574c15661a3a",
+      "name": "DSH",
+      "reason": "Public bot profile returned HTTP 404 before testing; no assumption about the cause."
+    },
+    {
+      "bot": "b_574c15661a3a",
+      "name": "DSH",
+      "reason": "Public bot profile returned HTTP 404 before testing; no assumption about the cause."
+    },
+    {
+      "bot": "b_d5ba7112a3ee",
+      "name": "三家姓炉",
+      "reason": "Version changed and current rank is 21; keep the limited prospective test budget for the frozen current top ten."
+    },
+    {
+      "bot": "b_d5ba7112a3ee",
+      "name": "三家姓炉",
+      "reason": "Version changed and current rank is 21; keep the limited prospective test budget for the frozen current top ten."
+    }
+  ],
+  "supplementary": {
+    "games": 2,
+    "points": 0,
+    "rows": [
+      {
+        "name": "Chth1z",
+        "seat": 0,
+        "score": 0,
+        "p99_ms": 0.7,
+        "faults": 0
+      },
+      {
+        "name": "Chth1z",
+        "seat": 1,
+        "score": 0,
+        "p99_ms": 0.6,
+        "faults": 0
+      }
+    ]
+  },
+  "current_available_top_ten": {
+    "games": 18,
+    "points": 7,
+    "faults": 0,
+    "maximum_p99_ms": 0.8
+  },
+  "original_promotion_gate": {
+    "current_top_ten_candidate_minimum_points": 9,
+    "current_top_ten_candidate_games": 18,
+    "u2_control": "candidate points at least the matched v21 control",
+    "faults": 0,
+    "maximum_observed_p99_ms": 7,
+    "note": "Two games per opponent are a canary, not evidence of stable high win rate. Holdout trade-offs must be disclosed."
+  },
+  "missing_required_games": 2,
+  "gate_passed": false,
+  "decision": "keep_v21",
+  "decision_note": "The frozen 18-game / 9-point gate is unchanged. Unavailable games are missing evidence; supplementary games do not repair the frozen panel."
+}

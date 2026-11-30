@@ -1,0 +1,60 @@
+{
+  "scope": "Follow-up development experiments only. Frozen v22 and final online gate unchanged. All four probes rejected on the 120-game public development panel; no probe-specific holdout used.",
+  "public": {
+    "probe-any-risk.cpp": {
+      "games": 120,
+      "points": 53.0,
+      "baseline_points": 57.0,
+      "better": 6,
+      "worse": 10,
+      "invalid": 0
+    },
+    "probe-confidence.cpp": {
+      "games": 120,
+      "points": 49.0,
+      "baseline_points": 57.0,
+      "better": 2,
+      "worse": 10,
+      "invalid": 0
+    }
+  },
+  "native": {
+    "probe-any-risk.cpp": {
+      "games": 120,
+      "points": 93.0,
+      "baseline_points": 95.0,
+      "better": 1,
+      "worse": 3,
+      "invalid": 0
+    },
+    "probe-confidence.cpp": {
+      "games": 120,
+      "points": 93.0,
+      "baseline_points": 95.0,
+      "better": 0,
+      "worse": 2,
+      "invalid": 0
+    }
+  },
+  "action_calibration": {
+    "probe-action-balanced.cpp": {
+      "games": 120,
+      "points": 51.0,
+      "baseline_points": 57.0,
+      "better": 3,
+      "worse": 9,
+      "invalid": 0
+    }
+  },
+  "dash_melee": {
+    "probe-dash-melee.cpp": {
+      "games": 120,
+      "points": 53.0,
+      "baseline_points": 57.0,
+      "better": 5,
+      "worse": 9,
+      "invalid": 0
+    }
+  },
+  "note": "Native probe games against v21 are additional diagnostics and excluded from the matched 120-game historical comparison."
+}

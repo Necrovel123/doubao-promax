@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-30T09:39:41.140440+00:00",
+  "purpose": "Estimate generalization and paired seed sensitivity of the already-frozen v22 against v21 while online hourly quota renews. This does not change the original failed promotion gate and will not be used to tune a policy.",
+  "seeds": [
+    7395903,
+    7854402,
+    7715963,
+    8914751,
+    7478061,
+    8049075,
+    7700948,
+    8410191,
+    7284451,
+    8687119,
+    7885761,
+    7865970
+  ],
+  "maps": "all six official maps",
+  "seats": [
+    0,
+    1
+  ],
+  "opponents": {
+    "claude-current": "v_c94e0773176a",
+    "weak-current": "v_33b68dac5ad6",
+    "furnace": "v_dff4eab9700e",
+    "qwen-current": "v_4eaa54bcfb87",
+    "lite": "v_c27b827f1ed5"
+  },
+  "games_per_version": 720,
+  "analysis": "Paired differences at identical opponent/map/seed/seat; bootstrap mirrored pairs within each opponent. Report each opponent and leave-one-opponent-out totals. No claim of top-ten coverage or U2 evaluation from this panel.",
+  "source_sha256": {
+    "doubao_promax_v22.cpp": "ecdf87693052bb7ae6cb53b2633f7b7801bc275251b907187658b55525480d25",
+    "../v21-upgrade-20261130/doubao_promax_v21.cpp": "12e990788fa6e3f369b6ebcd597bc757ee87c18c185e001305deec8ecb34e54f"
+  }
+}

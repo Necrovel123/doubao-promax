@@ -1,0 +1,22 @@
+[
+  {
+    "seat": 0,
+    "actions_identical": true,
+    "baseline_end": [
+      "END 117 1 45bb9cc3053ffb82 ko"
+    ],
+    "candidate_end": [
+      "END 117 1 45bb9cc3053ffb82 ko"
+    ]
+  },
+  {
+    "seat": 1,
+    "actions_identical": true,
+    "baseline_end": [
+      "END 105 0 6e8d69f2cb1aa6fc ko"
+    ],
+    "candidate_end": [
+      "END 105 0 6e8d69f2cb1aa6fc ko"
+    ]
+  }
+]

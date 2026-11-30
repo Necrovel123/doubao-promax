@@ -1,0 +1,13 @@
+{
+  "calibration_reproduced_all_parameters_exactly": true,
+  "experimental_guards_cpp17_syntax_passed": true,
+  "calibration_script_sha256": "f0df3d3d1f2e36da0af1b3d277e566ee6bfcdedef71bc33ff0e97d6b962f5883",
+  "guards_sha256": "8244816908465982c3cd36cbc4be24d590fa2f308ec98068aafb58a09b5bd1ed",
+  "note": "Research artifacts only; all related policy probes failed the public development gate.",
+  "verification_environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "platform": "win32",
+    "openblas_threads": 1
+  }
+}

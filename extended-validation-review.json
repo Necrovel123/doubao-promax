@@ -1,0 +1,175 @@
+{
+  "scope": "Additional fixed-source validation after original release-gate failure; not used for tuning or to override that gate.",
+  "source_sha256": {
+    "doubao_promax_v22.cpp": "ecdf87693052bb7ae6cb53b2633f7b7801bc275251b907187658b55525480d25",
+    "../v21-upgrade-20261130/doubao_promax_v21.cpp": "12e990788fa6e3f369b6ebcd597bc757ee87c18c185e001305deec8ecb34e54f"
+  },
+  "total": {
+    "games_per_version": 720,
+    "candidate_points": 360.5,
+    "baseline_points": 337.0,
+    "candidate_wins": 359,
+    "candidate_draws": 3,
+    "baseline_wins": 337,
+    "baseline_draws": 0,
+    "candidate_invalid": 0,
+    "baseline_invalid": 0,
+    "better": 63,
+    "worse": 40,
+    "net_points": 23.5
+  },
+  "opponents": {
+    "claude-current": {
+      "games_per_version": 144,
+      "candidate_points": 55.0,
+      "baseline_points": 52.0,
+      "candidate_wins": 55,
+      "candidate_draws": 0,
+      "baseline_wins": 52,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 9,
+      "worse": 6,
+      "net_points": 3.0
+    },
+    "weak-current": {
+      "games_per_version": 144,
+      "candidate_points": 39.0,
+      "baseline_points": 28.0,
+      "candidate_wins": 38,
+      "candidate_draws": 2,
+      "baseline_wins": 28,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 30,
+      "worse": 19,
+      "net_points": 11.0
+    },
+    "furnace": {
+      "games_per_version": 144,
+      "candidate_points": 73.0,
+      "baseline_points": 72.0,
+      "candidate_wins": 73,
+      "candidate_draws": 0,
+      "baseline_wins": 72,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 4,
+      "worse": 3,
+      "net_points": 1.0
+    },
+    "qwen-current": {
+      "games_per_version": 144,
+      "candidate_points": 71.0,
+      "baseline_points": 69.0,
+      "candidate_wins": 71,
+      "candidate_draws": 0,
+      "baseline_wins": 69,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 8,
+      "worse": 6,
+      "net_points": 2.0
+    },
+    "lite": {
+      "games_per_version": 144,
+      "candidate_points": 122.5,
+      "baseline_points": 116.0,
+      "candidate_wins": 122,
+      "candidate_draws": 1,
+      "baseline_wins": 116,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 12,
+      "worse": 6,
+      "net_points": 6.5
+    }
+  },
+  "leave_one_opponent_out": {
+    "claude-current": {
+      "games_per_version": 576,
+      "candidate_points": 305.5,
+      "baseline_points": 285.0,
+      "candidate_wins": 304,
+      "candidate_draws": 3,
+      "baseline_wins": 285,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 54,
+      "worse": 34,
+      "net_points": 20.5
+    },
+    "weak-current": {
+      "games_per_version": 576,
+      "candidate_points": 321.5,
+      "baseline_points": 309.0,
+      "candidate_wins": 321,
+      "candidate_draws": 1,
+      "baseline_wins": 309,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 33,
+      "worse": 21,
+      "net_points": 12.5
+    },
+    "furnace": {
+      "games_per_version": 576,
+      "candidate_points": 287.5,
+      "baseline_points": 265.0,
+      "candidate_wins": 286,
+      "candidate_draws": 3,
+      "baseline_wins": 265,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 59,
+      "worse": 37,
+      "net_points": 22.5
+    },
+    "qwen-current": {
+      "games_per_version": 576,
+      "candidate_points": 289.5,
+      "baseline_points": 268.0,
+      "candidate_wins": 288,
+      "candidate_draws": 3,
+      "baseline_wins": 268,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 55,
+      "worse": 34,
+      "net_points": 21.5
+    },
+    "lite": {
+      "games_per_version": 576,
+      "candidate_points": 238.0,
+      "baseline_points": 221.0,
+      "candidate_wins": 237,
+      "candidate_draws": 2,
+      "baseline_wins": 221,
+      "baseline_draws": 0,
+      "candidate_invalid": 0,
+      "baseline_invalid": 0,
+      "better": 51,
+      "worse": 34,
+      "net_points": 17.0
+    }
+  },
+  "paired_score_difference_pp_95_percent_bootstrap_interval": [
+    0.5555555555555556,
+    6.041666666666667
+  ],
+  "seed_cluster_score_difference_pp_95_percent_bootstrap_interval": [
+    0.3472222222222222,
+    6.319444444444445
+  ],
+  "bootstrap_repetitions": 10000,
+  "limitations": "Only five fixed public opponents and twelve new seeds. The first interval resamples mirror pairs within opponent; the second resamples whole seeds across maps and opponents. Neither establishes stable leaderboard rank, top-ten coverage, or U2 strength."
+}
