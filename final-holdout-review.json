@@ -1,0 +1,184 @@
+{
+  "source_sha256": "ecdf87693052bb7ae6cb53b2633f7b7801bc275251b907187658b55525480d25",
+  "panels": {
+    "public": {
+      "candidate": {
+        "games": 180,
+        "points": 85.5,
+        "invalid": 0,
+        "opponents": {
+          "claude-current": {
+            "games": 36,
+            "points": 12.0,
+            "wins": 12,
+            "draws": 0
+          },
+          "weak-current": {
+            "games": 36,
+            "points": 12.0,
+            "wins": 12,
+            "draws": 0
+          },
+          "furnace": {
+            "games": 36,
+            "points": 13.0,
+            "wins": 13,
+            "draws": 0
+          },
+          "qwen-current": {
+            "games": 36,
+            "points": 17.5,
+            "wins": 17,
+            "draws": 1
+          },
+          "lite": {
+            "games": 36,
+            "points": 31.0,
+            "wins": 31,
+            "draws": 0
+          }
+        }
+      },
+      "baseline": {
+        "games": 180,
+        "points": 83.5,
+        "invalid": 0,
+        "opponents": {
+          "claude-current": {
+            "games": 36,
+            "points": 16.0,
+            "wins": 16,
+            "draws": 0
+          },
+          "weak-current": {
+            "games": 36,
+            "points": 4.0,
+            "wins": 4,
+            "draws": 0
+          },
+          "furnace": {
+            "games": 36,
+            "points": 15.0,
+            "wins": 15,
+            "draws": 0
+          },
+          "qwen-current": {
+            "games": 36,
+            "points": 18.5,
+            "wins": 18,
+            "draws": 1
+          },
+          "lite": {
+            "games": 36,
+            "points": 30.0,
+            "wins": 30,
+            "draws": 0
+          }
+        }
+      },
+      "paired_changes": {
+        "better": 17,
+        "worse": 15,
+        "same": 148,
+        "net_points": 2.0
+      },
+      "gate_passed": true
+    },
+    "native": {
+      "candidate": {
+        "games": 216,
+        "points": 154.0,
+        "invalid": 0,
+        "opponents": {
+          "strong": {
+            "games": 36,
+            "points": 35.0,
+            "wins": 35,
+            "draws": 0
+          },
+          "public-249": {
+            "games": 36,
+            "points": 27.5,
+            "wins": 27,
+            "draws": 1
+          },
+          "public-3f": {
+            "games": 36,
+            "points": 22.5,
+            "wins": 22,
+            "draws": 1
+          },
+          "public-52": {
+            "games": 36,
+            "points": 26.0,
+            "wins": 26,
+            "draws": 0
+          },
+          "public-b7": {
+            "games": 36,
+            "points": 26.0,
+            "wins": 26,
+            "draws": 0
+          },
+          "..\\v21-upgrade-20261130\\doubao_promax_v21.cpp": {
+            "games": 36,
+            "points": 17.0,
+            "wins": 17,
+            "draws": 0
+          }
+        }
+      },
+      "baseline": {
+        "games": 216,
+        "points": 158.5,
+        "invalid": 0,
+        "opponents": {
+          "strong": {
+            "games": 36,
+            "points": 35.0,
+            "wins": 35,
+            "draws": 0
+          },
+          "public-249": {
+            "games": 36,
+            "points": 30.0,
+            "wins": 29,
+            "draws": 2
+          },
+          "public-3f": {
+            "games": 36,
+            "points": 25.0,
+            "wins": 25,
+            "draws": 0
+          },
+          "public-52": {
+            "games": 36,
+            "points": 27.0,
+            "wins": 27,
+            "draws": 0
+          },
+          "public-b7": {
+            "games": 36,
+            "points": 23.5,
+            "wins": 23,
+            "draws": 1
+          },
+          "..\\v21-upgrade-20261130\\doubao_promax_v21.cpp": {
+            "games": 36,
+            "points": 18.0,
+            "wins": 18,
+            "draws": 0
+          }
+        }
+      },
+      "paired_changes": {
+        "better": 11,
+        "worse": 14,
+        "same": 191,
+        "net_points": -4.5
+      },
+      "gate_passed": true
+    }
+  },
+  "gate_passed": true
+}

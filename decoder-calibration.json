@@ -1,0 +1,15 @@
+{
+  "selection_split": "validation only",
+  "validation_samples": 2366,
+  "metric": "weighted squared error after the game normalizes every nonzero movement command",
+  "threshold_losses": {
+    "0": 1.1379591579003772,
+    "0.2": 0.9151317327639995,
+    "0.4": 0.7167414213958843,
+    "0.6": 0.6656492806462503,
+    "0.8": 0.7251774085431852
+  },
+  "chosen_threshold": 0.6,
+  "note": "Continuous forecast MSE is different from executed movement error; no claim that continuous MSE equals gameplay quality.",
+  "source_sha256": "e7b4a147015e8b1bd476253619c6c646d08c16fabb503a6ab4a405f5a40c4674"
+}

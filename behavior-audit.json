@@ -1,0 +1,256 @@
+{
+  "scope": "training split only; events accepted by the referee, not repeated command labels",
+  "teachers": {
+    "Amakira-u2": {
+      "trajectories": 20,
+      "ticks": 2085,
+      "events": {
+        "DASH": 34,
+        "THROW": 34,
+        "SLASH": 13,
+        "RECALL": 8,
+        "KICK": 2
+      },
+      "events_per_1000_ticks": {
+        "DASH": 16.30695443645084,
+        "THROW": 16.30695443645084,
+        "SLASH": 6.235011990407674,
+        "RECALL": 3.8369304556354917,
+        "KICK": 0.9592326139088729
+      },
+      "median_event_distance": {
+        "DASH": 11757.163217501362,
+        "THROW": 3781.9601033196514,
+        "SLASH": 5201.422305485299,
+        "RECALL": 3323.9355305340373,
+        "KICK": 2665.458290187671
+      },
+      "dash_to_melee_within_8_ticks": 10
+    },
+    "最弱陪练": {
+      "trajectories": 4,
+      "ticks": 748,
+      "events": {
+        "DASH": 4,
+        "THROW": 7,
+        "SLASH": 21
+      },
+      "events_per_1000_ticks": {
+        "DASH": 5.347593582887701,
+        "THROW": 9.358288770053475,
+        "SLASH": 28.074866310160427
+      },
+      "median_event_distance": {
+        "DASH": 14663.667214894906,
+        "THROW": 3674.7135942818727,
+        "SLASH": 5243.032137990383
+      },
+      "dash_to_melee_within_8_ticks": 0
+    },
+    "DSH": {
+      "trajectories": 8,
+      "ticks": 1311,
+      "events": {
+        "DASH": 18,
+        "THROW": 15,
+        "KICK": 6,
+        "SLASH": 7,
+        "RECALL": 9
+      },
+      "events_per_1000_ticks": {
+        "DASH": 13.729977116704806,
+        "THROW": 11.441647597254004,
+        "KICK": 4.576659038901602,
+        "SLASH": 5.339435545385202,
+        "RECALL": 6.864988558352403
+      },
+      "median_event_distance": {
+        "DASH": 4363.5987908178395,
+        "THROW": 3575.811096800277,
+        "KICK": 1346.6776395446773,
+        "SLASH": 12144.947303302719,
+        "RECALL": 4368.192417923002
+      },
+      "dash_to_melee_within_8_ticks": 6
+    },
+    "Claude Dots Bot": {
+      "trajectories": 6,
+      "ticks": 937,
+      "events": {
+        "DASH": 8,
+        "THROW": 11,
+        "RECALL": 21,
+        "KICK": 2,
+        "SLASH": 10
+      },
+      "events_per_1000_ticks": {
+        "DASH": 8.537886872998932,
+        "THROW": 11.739594450373533,
+        "RECALL": 22.411953041622198,
+        "KICK": 2.134471718249733,
+        "SLASH": 10.672358591248665
+      },
+      "median_event_distance": {
+        "DASH": 13438.34821544517,
+        "THROW": 3589.9711698006713,
+        "RECALL": 4766.660571091674,
+        "KICK": 2846.96578465798,
+        "SLASH": 5570.739079534708
+      },
+      "dash_to_melee_within_8_ticks": 0
+    },
+    "我已启动": {
+      "trajectories": 8,
+      "ticks": 1843,
+      "events": {
+        "DASH": 9,
+        "THROW": 18,
+        "SLASH": 53,
+        "KICK": 5,
+        "RECALL": 4
+      },
+      "events_per_1000_ticks": {
+        "DASH": 4.883342376559956,
+        "THROW": 9.766684753119913,
+        "SLASH": 28.75746066196419,
+        "KICK": 2.7129679869777537,
+        "RECALL": 2.1703743895822027
+      },
+      "median_event_distance": {
+        "DASH": 11529.271442723517,
+        "THROW": 3171.9415190069317,
+        "SLASH": 4772.710445857783,
+        "KICK": 1009.523650044911,
+        "RECALL": 3469.493193073346
+      },
+      "dash_to_melee_within_8_ticks": 3
+    },
+    "purrstar的回旋镖": {
+      "trajectories": 6,
+      "ticks": 904,
+      "events": {
+        "THROW": 7,
+        "RECALL": 26,
+        "DASH": 5,
+        "KICK": 2,
+        "SLASH": 1
+      },
+      "events_per_1000_ticks": {
+        "THROW": 7.743362831858407,
+        "RECALL": 28.761061946902654,
+        "DASH": 5.530973451327434,
+        "KICK": 2.2123893805309733,
+        "SLASH": 1.1061946902654867
+      },
+      "median_event_distance": {
+        "THROW": 4021.219342438311,
+        "RECALL": 6519.4149646104925,
+        "DASH": 3639.9210156265754,
+        "KICK": 1551.8851427723412,
+        "SLASH": 1130.3848902033324
+      },
+      "dash_to_melee_within_8_ticks": 2
+    },
+    "三家姓炉": {
+      "trajectories": 4,
+      "ticks": 1011,
+      "events": {
+        "DASH": 5,
+        "THROW": 7,
+        "KICK": 3,
+        "RECALL": 2,
+        "SLASH": 1
+      },
+      "events_per_1000_ticks": {
+        "DASH": 4.945598417408506,
+        "THROW": 6.923837784371909,
+        "KICK": 2.9673590504451037,
+        "RECALL": 1.9782393669634026,
+        "SLASH": 0.9891196834817013
+      },
+      "median_event_distance": {
+        "DASH": 3111.628833906769,
+        "THROW": 4586.0344525526625,
+        "KICK": 1358.2286258211466,
+        "RECALL": 5007.364913149888,
+        "SLASH": 1550.8681439761408
+      },
+      "dash_to_melee_within_8_ticks": 4
+    },
+    "meow-forge": {
+      "trajectories": 8,
+      "ticks": 1068,
+      "events": {
+        "DASH": 16,
+        "SLASH": 12,
+        "THROW": 14,
+        "KICK": 4,
+        "RECALL": 5
+      },
+      "events_per_1000_ticks": {
+        "DASH": 14.9812734082397,
+        "SLASH": 11.235955056179776,
+        "THROW": 13.108614232209737,
+        "KICK": 3.745318352059925,
+        "RECALL": 4.681647940074907
+      },
+      "median_event_distance": {
+        "DASH": 12870.948844426584,
+        "SLASH": 5289.895436736089,
+        "THROW": 3344.2405571364434,
+        "KICK": 1314.1083384999124,
+        "RECALL": 4770.100732688986
+      },
+      "dash_to_melee_within_8_ticks": 5
+    },
+    "爱借鉴的千问": {
+      "trajectories": 8,
+      "ticks": 889,
+      "events": {
+        "DASH": 18,
+        "SLASH": 10,
+        "THROW": 12,
+        "RECALL": 3,
+        "KICK": 6
+      },
+      "events_per_1000_ticks": {
+        "DASH": 20.247469066366705,
+        "SLASH": 11.24859392575928,
+        "THROW": 13.498312710911136,
+        "RECALL": 3.374578177727784,
+        "KICK": 6.749156355455568
+      },
+      "median_event_distance": {
+        "DASH": 4694.915822176343,
+        "SLASH": 9745.809701230755,
+        "THROW": 3656.0229584340514,
+        "RECALL": 5362.111990624589,
+        "KICK": 2664.275769650478
+      },
+      "dash_to_melee_within_8_ticks": 10
+    },
+    "Lite0812的回旋镖": {
+      "trajectories": 6,
+      "ticks": 402,
+      "events": {
+        "DASH": 12,
+        "SLASH": 7,
+        "THROW": 5,
+        "KICK": 1
+      },
+      "events_per_1000_ticks": {
+        "DASH": 29.850746268656717,
+        "SLASH": 17.412935323383085,
+        "THROW": 12.437810945273633,
+        "KICK": 2.487562189054726
+      },
+      "median_event_distance": {
+        "DASH": 8218.708437557632,
+        "SLASH": 4006.3985073879007,
+        "THROW": 2189.718018375882,
+        "KICK": 1371.9303918202265
+      },
+      "dash_to_melee_within_8_ticks": 1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "weights_sha256": "92716e1061432c4d7b43e23d9504bd165aea19717da6b9b1f27c465480fcc967",
+  "max_logit_or_vector_error": 0.1008152961730957,
+  "mean_absolute_error": 0.006633989978581667,
+  "action_agreement": 0.9987138899881283,
+  "original_payload_sha256": "3ae5d3625692c5d0d0e80d195e53e1ae22afcbb3b75e26bf094cbbfb7ea4850d",
+  "samples": 10108,
+  "cpp_max_absolute_error": 1.9073486328125e-06,
+  "cpp_action_agreement": 1.0
+}

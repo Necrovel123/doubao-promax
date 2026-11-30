@@ -1,0 +1,6 @@
+{
+  "games": 24,
+  "same_observation_action_comparisons": 5638,
+  "all_actions_equal": true,
+  "scope": "Identifier shortening and removal of unreachable choose() only; model and tactical changes are evaluated separately."
+}

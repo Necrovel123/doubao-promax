@@ -1,0 +1,8 @@
+{
+  "public_training_reproduces_all_parameters_exactly": true,
+  "public_cpp_smoke_test_passed": true,
+  "public_export_matches_integrated_weights": true,
+  "training_rows": 10108,
+  "features": 32,
+  "no_inherited_actor_weights_in_public_package": true
+}
