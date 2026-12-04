@@ -1,5 +1,7 @@
 # doubao_promax
 
+当前公开出战版为 **v23**，包含完整源码、内嵌神经网络权重和打法选择网络参数。使用说明与验证结果见 [V23_RELEASE.md](V23_RELEASE.md)，完整程序见 [doubao_promax_v23.cpp](doubao_promax_v23.cpp)。
+
 回旋镖大作战排位 Bot 的可公开版本档案。作者账号：[Necrovel123](https://github.com/Necrovel123)。代码由作者与 AI 协作开发，后续维护使用 Codex。
 
 ## 发布范围
