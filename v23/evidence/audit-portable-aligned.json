@@ -1,0 +1,168 @@
+{
+  "method": "multiset overlap of 12 consecutive C++ tokens. Comments omitted. String constants and numbers normalized. Candidate coverage uses candidate window count as denominator. Local metric only.",
+  "historical_versions": 22,
+  "public_sources": 4,
+  "candidate_hashes": {
+    "portable-aligned": "be970fd28686491fae7ed1543729fcd1d13c8bc5bc2c79e6a749c719a1c185c2"
+  },
+  "pairs": {
+    "portable-aligned": {
+      "our_v1": {
+        "candidate_coverage": 0.6637234788480016,
+        "other_coverage": 0.8532131530629278,
+        "dice": 0.7466331687651544,
+        "source_sha": "c3a79dc493a7a870183327f6ee88789ed116627452a41555d2e0511d35e7cecb"
+      },
+      "our_v2": {
+        "candidate_coverage": 0.6662684706676708,
+        "other_coverage": 0.3841638715860086,
+        "dice": 0.4873350998660854,
+        "source_sha": "eafd4b54ccaf50bf98151caccd00d48dc4546c2e34b07b63fdf416d6ff2ed97e"
+      },
+      "our_v3": {
+        "candidate_coverage": 0.6662684706676708,
+        "other_coverage": 0.3833831440526001,
+        "dice": 0.48670644142392366,
+        "source_sha": "77bd9d21bbf6fda8d66f1cdf5729d1f4d72ae72c8379ef2b610373baf3cdbb87"
+      },
+      "our_v4": {
+        "candidate_coverage": 0.6662684706676708,
+        "other_coverage": 0.3819448579765378,
+        "dice": 0.4855458511151695,
+        "source_sha": "18caad4cf44b6cdd119a614c440aa0f46b1c56d18ec1b7f7d189b0d4d5fee9f4"
+      },
+      "our_v5": {
+        "candidate_coverage": 0.6662684706676708,
+        "other_coverage": 0.3784182424260303,
+        "dice": 0.4826866092846056,
+        "source_sha": "af9434721cfa38c02929ed15614aefcf5b38b41f2fa6d2683df6d3a50e92e4f7"
+      },
+      "our_v6": {
+        "candidate_coverage": 0.6662684706676708,
+        "other_coverage": 0.3750603026094584,
+        "dice": 0.4799461239149955,
+        "source_sha": "0fe48250757a6c62527e705d41cf9fcd4275d3bab1a8458ada673318dc2f57bf"
+      },
+      "our_v7": {
+        "candidate_coverage": 0.007479159633313423,
+        "other_coverage": 0.0068906115417743325,
+        "dice": 0.00717283289540864,
+        "source_sha": "e743f8405cae67e01238b4764a527dbb89685abd6c17902f9af1a74e73cc6709"
+      },
+      "our_v8": {
+        "candidate_coverage": 0.00768691406757213,
+        "other_coverage": 0.006802252096978053,
+        "dice": 0.007217575772353759,
+        "source_sha": "0efaa1b8099d11f6dabbd144352be5dc02f5320b15dd36f93dbbe359b67b2cab"
+      },
+      "our_v9": {
+        "candidate_coverage": 0.05598982003272132,
+        "other_coverage": 0.04461920529801325,
+        "dice": 0.04966197150655902,
+        "source_sha": "956ca4703a4fb78336d26222b64170238460c031ee648c6f2af8da0b682a68f5"
+      },
+      "our_v10": {
+        "candidate_coverage": 0.05702859220401486,
+        "other_coverage": 0.043661523779226975,
+        "dice": 0.04945778858822337,
+        "source_sha": "2271d9507a06370d2cee48770e88dc51583b6d5f284d27d35097c490ecc2e91f"
+      },
+      "our_v11": {
+        "candidate_coverage": 0.05702859220401486,
+        "other_coverage": 0.04227141482194418,
+        "dice": 0.048553456338370715,
+        "source_sha": "c1de1aa4b138b07542357174b49b80427360c15dd05f3798549ee490581b77a2"
+      },
+      "our_v12": {
+        "candidate_coverage": 0.05697665359545018,
+        "other_coverage": 0.04168804271409299,
+        "dice": 0.04814782303370786,
+        "source_sha": "ebd0f665041ba05777e38f7abb0d760973c6fc6c2b476fc33744a39b986cd4b4"
+      },
+      "our_v13": {
+        "candidate_coverage": 0.05697665359545018,
+        "other_coverage": 0.04146350682239105,
+        "dice": 0.04799772481158596,
+        "source_sha": "8a67ee61a7a65ebc267e65f978ee1d4d12e132a2db8bc8453d58e2e40f4309c0"
+      },
+      "our_v14": {
+        "candidate_coverage": 0.05697665359545018,
+        "other_coverage": 0.040880210177197264,
+        "dice": 0.04760458253775386,
+        "source_sha": "8ef306028b55de31372412d1d7a2d0177f3d6b6ef1df528cd7ad34b70b856c8c"
+      },
+      "our_v15": {
+        "candidate_coverage": 0.05697665359545018,
+        "other_coverage": 0.040656734119042325,
+        "dice": 0.04745271490521353,
+        "source_sha": "7cad610db875f6124fb5bc01f6d4e8dd5f2db34e7534963cb37de9d05ca89c95"
+      },
+      "our_v16": {
+        "candidate_coverage": 0.05863868906951983,
+        "other_coverage": 0.03934963316661729,
+        "dice": 0.047095630409844616,
+        "source_sha": "b9e265c568928d3eaa388fbf268b127c9be783ee1b800428477371f3243a55bc"
+      },
+      "our_v17": {
+        "candidate_coverage": 0.05863868906951983,
+        "other_coverage": 0.039144303446362945,
+        "dice": 0.04694825919264796,
+        "source_sha": "f1f6c981dec243c46363b7ffcb2b42663d41be3b47e463568ba47f491ce385d2"
+      },
+      "our_v18": {
+        "candidate_coverage": 0.005946970680655465,
+        "other_coverage": 0.012024153321081648,
+        "dice": 0.007958020572699473,
+        "source_sha": "f179a8b0b4c636e36ad342009a6a24288d3129b28e4d153f53f072abf5e43675"
+      },
+      "our_v19": {
+        "candidate_coverage": 0.006076817202067156,
+        "other_coverage": 0.012043232115285641,
+        "dice": 0.00807773961371835,
+        "source_sha": "7125724a51c2d863ec466809c04fe879162dcadfe803452678f3374822676417"
+      },
+      "our_v20": {
+        "candidate_coverage": 0.00602487859350248,
+        "other_coverage": 0.012160603836880175,
+        "dice": 0.008057653902926109,
+        "source_sha": "12cdaa3e242abcb549114f4ff08df05efc2a0e823fd7d9ccfef0a36e1d830bb6"
+      },
+      "our_v21": {
+        "candidate_coverage": 0.0051678915521853165,
+        "other_coverage": 0.010573295786621327,
+        "dice": 0.006942506279653921,
+        "source_sha": "12e990788fa6e3f369b6ebcd597bc757ee87c18c185e001305deec8ecb34e54f"
+      },
+      "our_v22": {
+        "candidate_coverage": 0.6168229153140987,
+        "other_coverage": 0.4382045274246813,
+        "dice": 0.5123934850609427,
+        "source_sha": "d4f00929abae906d4d530294c2ac212797a4d0f237b9b36ab1999aa7f00375ae"
+      },
+      "public_v_249c08387105": {
+        "candidate_coverage": 0.6671514270132703,
+        "other_coverage": 0.32150678931230836,
+        "dice": 0.4339087254670135,
+        "source_sha": "1bcd6dfa4e78dd900b175bb277b2d9a708e824be382ed8394ab33ebdcc8e2ba7"
+      },
+      "public_v_3f28941c3881": {
+        "candidate_coverage": 0.050094787960630535,
+        "other_coverage": 0.048851520753665764,
+        "dice": 0.04946534348796061,
+        "source_sha": "f3a246b2482b32d3f3797d2afe936fe96c384bec0f7d0d1da8a81f1484f3daca"
+      },
+      "public_v_52b79d424956": {
+        "candidate_coverage": 0.6646064351936012,
+        "other_coverage": 0.3967936493170225,
+        "dice": 0.4969127412527669,
+        "source_sha": "8861dbbb60053c5011dd8877baf84170c2644f1a9785e0e41e08d65ea343c567"
+      },
+      "public_v_b72527257622": {
+        "candidate_coverage": 0.6629703690238139,
+        "other_coverage": 0.9940812273665356,
+        "dice": 0.7954446313952763,
+        "source_sha": "505210a5832a8f843027a87bb0581a0e4b7b56d2ed42f44645f2e98a2c05fa76"
+      }
+    }
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "equal": 48,
+  "games": 48,
+  "rows": [
+    {
+      "fixture": [
+        "mid",
+        "twinlakes",
+        908711752,
+        0
+      ],
+      "before": "c14279a160b02485",
+      "after": "c14279a160b02485"
+    },
+    {
+      "fixture": [
+        "mid",
+        "twinlakes",
+        908711752,
+        1
+      ],
+      "before": "8630203e3c502f03",
+      "after": "8630203e3c502f03"
+    },
+    {
+      "fixture": [
+        "mid",
+        "twinlakes",
+        935129511,
+        0
+      ],
+      "before": "f28db735614b213a",
+      "after": "f28db735614b213a"
+    },
+    {
+      "fixture": [
+        "mid",
+        "twinlakes",
+        935129511,
+        1
+      ],
+      "before": "e11b24730caaad99",
+      "after": "e11b24730caaad99"
+    },
+    {
+      "fixture": [
+        "mid",
+        "yinyang",
+        908711752,
+        0
+      ],
+      "before": "e6a8fe56bd3a1f97",
+      "after": "e6a8fe56bd3a1f97"
+    },
+    {
+      "fixture": [
+        "mid",
+        "yinyang",
+        908711752,
+        1
+      ],
+      "before": "8cfabc75195c4f3d",
+      "after": "8cfabc75195c4f3d"
+    },
+    {
+      "fixture": [
+        "mid",
+        "yinyang",
+        935129511,
+        0
+      ],
+      "before": "4c928656e4acf1e3",
+      "after": "4c928656e4acf1e3"
+    },
+    {
+      "fixture": [
+        "mid",
+        "yinyang",
+        935129511,
+        1
+      ],
+      "before": "7fbb0208c1b9ebfe",
+      "after": "7fbb0208c1b9ebfe"
+    },
+    {
+      "fixture": [
+        "mid",
+        "stonecircle",
+        908711752,
+        0
+      ],
+      "before": "532771f29fea4b75",
+      "after": "532771f29fea4b75"
+    },
+    {
+      "fixture": [
+        "mid",
+        "stonecircle",
+        908711752,
+        1
+      ],
+      "before": "1aa4e338cf685c31",
+      "after": "1aa4e338cf685c31"
+    },
+    {
+      "fixture": [
+        "mid",
+        "stonecircle",
+        935129511,
+        0
+      ],
+      "before": "cea695e468dec29a",
+      "after": "cea695e468dec29a"
+    },
+    {
+      "fixture": [
+        "mid",
+        "stonecircle",
+        935129511,
+        1
+      ],
+      "before": "1814db42581c0011",
+      "after": "1814db42581c0011"
+    },
+    {
+      "fixture": [
+        "mid",
+        "skybridge",
+        908711752,
+        0
+      ],
+      "before": "fdbb46cec5d01115",
+      "after": "fdbb46cec5d01115"
+    },
+    {
+      "fixture": [
+        "mid",
+        "skybridge",
+        908711752,
+        1
+      ],
+      "before": "1780038f3e50395a",
+      "after": "1780038f3e50395a"
+    },
+    {
+      "fixture": [
+        "mid",
+        "skybridge",
+        935129511,
+        0
+      ],
+      "before": "ce9ec3ab9d664610",
+      "after": "ce9ec3ab9d664610"
+    },
+    {
+      "fixture": [
+        "mid",
+        "skybridge",
+        935129511,
+        1
+      ],
+      "before": "5af3a4af65f10647",
+      "after": "5af3a4af65f10647"
+    },
+    {
+      "fixture": [
+        "mid",
+        "ruins",
+        908711752,
+        0
+      ],
+      "before": "8c94e1c166df75b5",
+      "after": "8c94e1c166df75b5"
+    },
+    {
+      "fixture": [
+        "mid",
+        "ruins",
+        908711752,
+        1
+      ],
+      "before": "6d175e7672d69790",
+      "after": "6d175e7672d69790"
+    },
+    {
+      "fixture": [
+        "mid",
+        "ruins",
+        935129511,
+        0
+      ],
+      "before": "034b559e3c395ac6",
+      "after": "034b559e3c395ac6"
+    },
+    {
+      "fixture": [
+        "mid",
+        "ruins",
+        935129511,
+        1
+      ],
+      "before": "e2ed96e94eb72b9d",
+      "after": "e2ed96e94eb72b9d"
+    },
+    {
+      "fixture": [
+        "mid",
+        "icefloes",
+        908711752,
+        0
+      ],
+      "before": "a7ecb83373043154",
+      "after": "a7ecb83373043154"
+    },
+    {
+      "fixture": [
+        "mid",
+        "icefloes",
+        908711752,
+        1
+      ],
+      "before": "2c53547b8ca38438",
+      "after": "2c53547b8ca38438"
+    },
+    {
+      "fixture": [
+        "mid",
+        "icefloes",
+        935129511,
+        0
+      ],
+      "before": "6f5dc83e8725a04e",
+      "after": "6f5dc83e8725a04e"
+    },
+    {
+      "fixture": [
+        "mid",
+        "icefloes",
+        935129511,
+        1
+      ],
+      "before": "7c7e0a4479fcce36",
+      "after": "7c7e0a4479fcce36"
+    },
+    {
+      "fixture": [
+        "strong",
+        "twinlakes",
+        908711752,
+        0
+      ],
+      "before": "afaa666873665553",
+      "after": "afaa666873665553"
+    },
+    {
+      "fixture": [
+        "strong",
+        "twinlakes",
+        908711752,
+        1
+      ],
+      "before": "ee8cc4902e4abcc7",
+      "after": "ee8cc4902e4abcc7"
+    },
+    {
+      "fixture": [
+        "strong",
+        "twinlakes",
+        935129511,
+        0
+      ],
+      "before": "e9e0cdd64b4ce217",
+      "after": "e9e0cdd64b4ce217"
+    },
+    {
+      "fixture": [
+        "strong",
+        "twinlakes",
+        935129511,
+        1
+      ],
+      "before": "7686da0aa334df0f",
+      "after": "7686da0aa334df0f"
+    },
+    {
+      "fixture": [
+        "strong",
+        "yinyang",
+        908711752,
+        0
+      ],
+      "before": "ff8bb81e28a1aa29",
+      "after": "ff8bb81e28a1aa29"
+    },
+    {
+      "fixture": [
+        "strong",
+        "yinyang",
+        908711752,
+        1
+      ],
+      "before": "00a2a5dfe904e49c",
+      "after": "00a2a5dfe904e49c"
+    },
+    {
+      "fixture": [
+        "strong",
+        "yinyang",
+        935129511,
+        0
+      ],
+      "before": "8994696a127694eb",
+      "after": "8994696a127694eb"
+    },
+    {
+      "fixture": [
+        "strong",
+        "yinyang",
+        935129511,
+        1
+      ],
+      "before": "3a933e885143a6c4",
+      "after": "3a933e885143a6c4"
+    },
+    {
+      "fixture": [
+        "strong",
+        "stonecircle",
+        908711752,
+        0
+      ],
+      "before": "ab0c0dc0c5ab1070",
+      "after": "ab0c0dc0c5ab1070"
+    },
+    {
+      "fixture": [
+        "strong",
+        "stonecircle",
+        908711752,
+        1
+      ],
+      "before": "1c49d21f04c3f9a3",
+      "after": "1c49d21f04c3f9a3"
+    },
+    {
+      "fixture": [
+        "strong",
+        "stonecircle",
+        935129511,
+        0
+      ],
+      "before": "8785c2ad267a8a85",
+      "after": "8785c2ad267a8a85"
+    },
+    {
+      "fixture": [
+        "strong",
+        "stonecircle",
+        935129511,
+        1
+      ],
+      "before": "e61a7e708e7c1e32",
+      "after": "e61a7e708e7c1e32"
+    },
+    {
+      "fixture": [
+        "strong",
+        "skybridge",
+        908711752,
+        0
+      ],
+      "before": "bbab509997ad696f",
+      "after": "bbab509997ad696f"
+    },
+    {
+      "fixture": [
+        "strong",
+        "skybridge",
+        908711752,
+        1
+      ],
+      "before": "7e8a2533cc792614",
+      "after": "7e8a2533cc792614"
+    },
+    {
+      "fixture": [
+        "strong",
+        "skybridge",
+        935129511,
+        0
+      ],
+      "before": "ff96192e5928af31",
+      "after": "ff96192e5928af31"
+    },
+    {
+      "fixture": [
+        "strong",
+        "skybridge",
+        935129511,
+        1
+      ],
+      "before": "5096eb3993e591f7",
+      "after": "5096eb3993e591f7"
+    },
+    {
+      "fixture": [
+        "strong",
+        "ruins",
+        908711752,
+        0
+      ],
+      "before": "dd01811d7c54f42c",
+      "after": "dd01811d7c54f42c"
+    },
+    {
+      "fixture": [
+        "strong",
+        "ruins",
+        908711752,
+        1
+      ],
+      "before": "b20cf651e970b76f",
+      "after": "b20cf651e970b76f"
+    },
+    {
+      "fixture": [
+        "strong",
+        "ruins",
+        935129511,
+        0
+      ],
+      "before": "23ab4a08f5182bdf",
+      "after": "23ab4a08f5182bdf"
+    },
+    {
+      "fixture": [
+        "strong",
+        "ruins",
+        935129511,
+        1
+      ],
+      "before": "c36731f9e69cd044",
+      "after": "c36731f9e69cd044"
+    },
+    {
+      "fixture": [
+        "strong",
+        "icefloes",
+        908711752,
+        0
+      ],
+      "before": "0375c67673b88dd5",
+      "after": "0375c67673b88dd5"
+    },
+    {
+      "fixture": [
+        "strong",
+        "icefloes",
+        908711752,
+        1
+      ],
+      "before": "cd69a5353e652679",
+      "after": "cd69a5353e652679"
+    },
+    {
+      "fixture": [
+        "strong",
+        "icefloes",
+        935129511,
+        0
+      ],
+      "before": "ee74da1c5ac24496",
+      "after": "ee74da1c5ac24496"
+    },
+    {
+      "fixture": [
+        "strong",
+        "icefloes",
+        935129511,
+        1
+      ],
+      "before": "74ee403c4360c84c",
+      "after": "74ee403c4360c84c"
+    }
+  ],
+  "base": "35c287c5c95e18cf3a5abec40979f0fa45dc8c376a7e8d09de96e19d61f46642",
+  "packed": "142eb25908825bdefa42f517b61eeac297733e6b7c5e44204ba32998afbd5eaf"
+}

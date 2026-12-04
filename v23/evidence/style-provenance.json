@@ -1,0 +1,38 @@
+{
+  "source": "3e9e7764313f4850dcc74595d5788dd3cf4c485b8fafb07de5f6750826be2ee1",
+  "official_template": "3c45aebb010d6adc49175af869729411320be657bdf1ffc8b9a1da1b85371920",
+  "reference_path": "20261129版本\\meow-ai-arena\\official\\boomerang\\bots\\gpt-6.2-astra\\player.cpp",
+  "official_notice": "7ffaac2d2e27576ee4d8417d8985999a0bcc5b76c9693b42f33f4319252a179a",
+  "local_compared": 26,
+  "large_payloads": 2,
+  "payload_lengths": [
+    48710,
+    24414
+  ],
+  "exact_20000_character_matches": [],
+  "actor_from": "independent random normal",
+  "actor": "fffcee21a9ede18bfb14ff1e382640839c6529b3d0e95d722a480ba499e53e0a",
+  "forecast": "cf5ded24e984150241bd096496a4b39dd76bca94f588bd33ff0f08656ec77f6e",
+  "hit": "e6eb22f85881b2ca9ea301112e6a57bc0457144f0e4389889418a853729e3008",
+  "strategy": "ac1664d6b968d43fbf2ce30918db08c281dbf5af5ef0f56b4c9a5d7b737a1c8c",
+  "movement_epoch": 8,
+  "movement_parameters": [
+    -0.08942342576336022,
+    1.788411326191211,
+    0.05451896269378898,
+    0.7316886938953325,
+    0.24138723403634543,
+    0.7678490247502713,
+    1.359786722401269,
+    2.33440438297569,
+    0.8257934192075531,
+    0.1167385730539609,
+    1.0287261335440436,
+    1.272924920790964,
+    1.3346913920568908,
+    -1.0216233821305676,
+    0.6794102005917523,
+    -0.3513921443826523
+  ],
+  "server_status": null
+}

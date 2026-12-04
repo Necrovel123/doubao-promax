@@ -1,0 +1,12 @@
+[
+  {
+    "split": "valid",
+    "games": 312,
+    "rows": 23149
+  },
+  {
+    "split": "train",
+    "games": 2232,
+    "rows": 169632
+  }
+]
